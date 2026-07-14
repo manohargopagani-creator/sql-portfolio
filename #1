@@ -52,3 +52,4 @@ WITH distinct_users AS(
 SELECT user_id, followers*100.0/(SELECT count(*) FROM distinct_users) as famous_percentage
 FROM follower_count
 order by user_id;
+--my first code
